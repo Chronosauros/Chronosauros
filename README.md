@@ -6,7 +6,7 @@
 
 **Contour** - [contoureq.app](https://contoureq.app/) · [Google Play](https://play.google.com/store/apps/details?id=io.github.chronosauros.contour) · [source](https://github.com/Chronosauros/contour) · [download the APK](https://github.com/Chronosauros/contour/releases/latest)
 
-<a href="https://contoureq.app/"><img src="images/contour-board.jpg?v=14" width="100%" alt="Contour - Android app, open source. EQ manager for the CrinEar Protocol Micro and Max, FiiO KA15, K13 R2R, Air Link, JadeAudio JA11 and JIEZI, SnowSky Melody, Tiny A and Retro Nano, TRN Black Pearl, Moondrop Dawn Pro 2, Echo-A, DUSK-SP, MAY, FreeDSP Mini and CHU II DSP, Kiwi Ears Allegro Mini, AD1 and AD1 Pro, Fosi Audio DS3, JCally JM12, Tanchjim Space 2, EPZ TP65, AFUL EMBER-01, NiceHCK Octave, TTGK Hi-MAX, Truthear KEYX and LETSHUOER LC01 - keep profiles on your phone, send one in seconds."></a>
+<a href="https://contoureq.app/"><img src="images/contour-board.jpg?v=15" width="100%" alt="Contour for Android. Pick an EQ profile from your library and hold to send it to your DAC. The WARM profile is shown on a FiiO KA15."></a>
 
 Like Contour? [Help fund the next DAC on Ko-fi](https://ko-fi.com/chronosaur)
 
