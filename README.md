@@ -6,7 +6,7 @@
 
 **Contour** - [contoureq.app](https://contoureq.app/) · [Google Play](https://play.google.com/store/apps/details?id=io.github.chronosauros.contour) · [source](https://github.com/Chronosauros/contour) · [download the APK](https://github.com/Chronosauros/contour/releases/latest)
 
-<a href="https://contoureq.app/"><img src="images/contour-board.jpg?v=15" width="100%" alt="Contour for Android. Pick an EQ profile from your library and hold to send it to your DAC. The WARM profile is shown on a FiiO KA15."></a>
+<a href="https://contoureq.app/"><img src="images/contour-board.svg?v=16" width="100%" alt="Contour for Android. Connect a FiiO KA15, choose WARM from your EQ library, adjust the curve, then hold to send it to the DAC."></a>
 
 Like Contour? [Help fund the next DAC on Ko-fi](https://ko-fi.com/chronosaur)
 
