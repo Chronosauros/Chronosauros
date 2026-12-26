@@ -18,6 +18,12 @@ Like Contour? [Help fund the next DAC on Ko-fi](https://ko-fi.com/chronosaur)
 
 <br>
 
+**Gremlin Amp** - 3D printable case for the Gremlin headphone amp. Coming really soon.
+
+<img src="images/gremlin-amp-board.svg?v=1" width="100%" alt="Gremlin Amp - 3D printable case for the Gremlin headphone amp. Coming really soon.">
+
+<br>
+
 **Filament Room** - work in progress - [filament-room.vercel.app](https://filament-room.vercel.app) · [source](https://github.com/Chronosauros/filament-room)
 
 <a href="https://filament-room.vercel.app"><img src="images/filament-room-board.jpg?v=3" width="100%" alt="Filament Room - website, work in progress. A 3D filament shelf in a painted workshop - open any spool for its print temperatures."></a>
