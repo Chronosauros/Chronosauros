@@ -12,15 +12,15 @@ Like Contour? [Help fund the next DAC on Ko-fi](https://ko-fi.com/chronosaur)
 
 <br>
 
-**EQ Sweep** - now on Google Play - [get the app](https://play.google.com/store/apps/details?id=app.eqsweep) · [eqsweep.app](https://eqsweep.app/) · [showcase repo](https://github.com/Chronosauros/eq-sweep)
-
-<a href="https://play.google.com/store/apps/details?id=app.eqsweep"><img src="images/eq-sweep-teaser.jpg?v=7" width="100%" alt="EQ Sweep - Tuning by ear, made easier. Now on Google Play."></a>
-
-<br>
-
 **Gremlin Amp** - 3D printable case for the Gremlin headphone amp. Coming really soon.
 
 <img src="images/gremlin-amp-board.svg?v=1" width="100%" alt="Gremlin Amp - 3D printable case for the Gremlin headphone amp. Coming really soon.">
+
+<br>
+
+**EQ Sweep** - now on Google Play - [get the app](https://play.google.com/store/apps/details?id=app.eqsweep) · [eqsweep.app](https://eqsweep.app/) · [showcase repo](https://github.com/Chronosauros/eq-sweep)
+
+<a href="https://play.google.com/store/apps/details?id=app.eqsweep"><img src="images/eq-sweep-teaser.jpg?v=7" width="100%" alt="EQ Sweep - Tuning by ear, made easier. Now on Google Play."></a>
 
 <br>
 
